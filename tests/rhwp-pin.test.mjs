@@ -41,8 +41,8 @@ test('writer가 deterministic lock을 만들고 verifier가 정상 fixture를 �
 
 test('실제 저장소의 rhwp pin과 managed artifact가 일치한다', async () => {
   const pin = await verifyRepositoryPin({ repoRoot });
-  assert.equal(pin.rhwp_release_tag, 'v0.9.1');
-  assert.equal(pin.rhwp_commit, '981ce66b4183b13c1a3b5907e04a8969c8c42034');
+  assert.equal(pin.rhwp_release_tag, 'v0.9.2');
+  assert.equal(pin.rhwp_commit, 'c5208776a4d6c53eb228ad240a5253f79934eb19');
 });
 
 mutationTest(
