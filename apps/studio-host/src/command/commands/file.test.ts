@@ -1,4 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import * as fileModule from './file';
 import {
   confirmSaveBeforeReplacingDocument,
   fileCommands,
@@ -8,6 +9,7 @@ const upstreamOpen = vi.hoisted(() => vi.fn());
 const upstreamPrint = vi.hoisted(() => vi.fn());
 const directPrint = vi.hoisted(() => vi.fn());
 const upstreamConfirm = vi.hoisted(() => vi.fn());
+const upstreamFlushDeferredPagination = vi.hoisted(() => vi.fn());
 const resolveRecentPath = vi.hoisted(() => vi.fn());
 const host = vi.hoisted(() => ({
   activeSession: null as null | { docId: string },
@@ -22,6 +24,7 @@ const host = vi.hoisted(() => ({
 
 vi.mock('@upstream/command/commands/file', () => ({
   confirmSaveBeforeReplacingDocument: upstreamConfirm,
+  flushDeferredPaginationBeforeExplicitOutput: upstreamFlushDeferredPagination,
   fileCommands: [
     { id: 'file:new-doc', label: 'New', execute: vi.fn() },
     { id: 'file:open', label: 'Open', execute: upstreamOpen },
@@ -153,6 +156,11 @@ describe('native file command leaf adapters', () => {
     expect(command('file:save-as-hwpx').label).toBe('Save HWPX');
     expect(command('file:print-to-pdf').label).toBe('PDF');
     expect(command('file:print').label).toBe('Print');
+  });
+
+  it('forwards non-overridden upstream exports such as flushDeferredPaginationBeforeExplicitOutput', () => {
+    const forwarded = (fileModule as Record<string, unknown>).flushDeferredPaginationBeforeExplicitOutput;
+    expect(forwarded).toBe(upstreamFlushDeferredPagination);
   });
 });
 
