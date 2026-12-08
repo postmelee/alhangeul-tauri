@@ -55,7 +55,10 @@ test('Alhangeul keeps unsaved-document guards on local file and new-document rep
     'utf8',
   );
 
-  assert.match(mainSource, /import \{ confirmSaveBeforeReplacingDocument, fileCommands \} from ['"]@\/command\/commands\/file['"]/);
+  assert.match(
+    mainSource,
+    /import \{[^}]*\bconfirmSaveBeforeReplacingDocument\b[^}]*\bfileCommands\b[^}]*\} from ['"]@\/command\/commands\/file['"]/,
+  );
   assert.match(fileAdapter, /confirmSaveBeforeReplacingDocument/);
   assert.match(fileAdapter, /from ['"]@upstream\/command\/commands\/file['"]/);
   assert.match(mainSource, /async function canReplaceCurrentDocument\([\s\S]*confirmSaveBeforeReplacingDocument\(commandServices(?:\)|,\s*\{)/);

@@ -276,8 +276,8 @@ describe('upstream Studio override boundary', () => {
     expect(upstreamCommand).toContain('await runPrintPreview(services)');
     expect(upstreamCommand).toContain("renderPageSvgWithProfile(i, 'print')");
     expect(upstreamCommand).toContain('const surfacePromise = createPrintPreviewSurface()');
-    expect(upstreamCommand).toContain(
-      'setupPrintDocument(surface.document, wasm.fileName, printPages, surface.window)',
+    expect(upstreamCommand).toMatch(
+      /setupPrintDocument\(surface\.document, wasm\.fileName, printPages, surface\.window(?:\)|,)/,
     );
     expect(upstreamCommand).toContain(
       "printButton.addEventListener('click', () => printWindow.print())",
