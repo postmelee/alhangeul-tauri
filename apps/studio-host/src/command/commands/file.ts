@@ -1,3 +1,4 @@
+export * from '@upstream/command/commands/file';
 import {
   confirmSaveBeforeReplacingDocument as confirmUpstreamReplacement,
   fileCommands as upstreamFileCommands,
