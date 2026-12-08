@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "metadata": {
+    "repository": "postmelee/alhangeul-tauri",
+    "status": "published",
+    "version": "0.1.5",
+    "tag": "v0.1.5",
+    "sourceSha": "772ec17ff4b425b4bc85e390ee26aa1600d790db",
+    "publishedAt": "2026-12-08T21:35:14Z",
+    "rhwp": {
+      "tag": "v0.9.2",
+      "commit": "c5208776a4d6c53eb228ad240a5253f79934eb19"
+    },
+    "previous": {
+      "version": "0.1.4",
+      "tag": "v0.1.4",
+      "sourceSha": "dad348a78f059dad282c8803737306d31b163c9d",
+      "rhwp": {
+        "tag": "v0.9.1",
+        "commit": "981ce66b4183b13c1a3b5907e04a8969c8c42034"
+      }
+    },
+    "assets": {
+      "linux-x86_64-appimage": {
+        "name": "Alhangeul_0.1.5_amd64.AppImage",
+        "size": 156641784,
+        "sha256": "02501c2d2ed1af5c445c0514f690d5516d6e770535d283712fe4babe9ed629fd",
+        "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_amd64.AppImage"
+      },
+      "linux-aarch64-deb": {
+        "name": "Alhangeul_0.1.5_arm64.deb",
+        "size": 99212658,
+        "sha256": "3d3448ae99671523a2c65a8f8c3775e16c9b58b5e6fda6b4dc2d093428986ef4",
+        "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_arm64.deb"
+      },
+      "linux-x86_64-deb": {
+        "name": "Alhangeul_0.1.5_amd64.deb",
+        "size": 100321886,
+        "sha256": "d4e499d1bbb863d60eb2a1ca4cbf2aad1f4525ec39871c83c393e8755732f173",
+        "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_amd64.deb"
+      },
+      "windows-x86_64-msi": {
+        "name": "Alhangeul_0.1.5_x64_en-US.msi",
+        "size": 95051776,
+        "sha256": "b78d3627f7a8fa09d1294fdf806da9c3f0faa46a7ad349e0603388fb66c9a453",
+        "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_x64_en-US.msi"
+      },
+      "windows-x86_64-nsis": {
+        "name": "Alhangeul_0.1.5_x64-setup.exe",
+        "size": 81450313,
+        "sha256": "56d2415def5d89cb5388e05fe15dc3b78beb9cc3fab56e171114609d7a8d016f",
+        "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_x64-setup.exe"
+      },
+      "linux-x86_64-rpm": {
+        "name": "Alhangeul-0.1.5-1.x86_64.rpm",
+        "size": 100318880,
+        "sha256": "80c2a62d16b141e3c191a0616a63895aacc29808e94804a2d1fd44a5a61c1641",
+        "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul-0.1.5-1.x86_64.rpm"
+      }
+    },
+    "updaterInventory": {
+      "schemaVersion": 1,
+      "repository": "postmelee/alhangeul-tauri",
+      "sourceSha": "772ec17ff4b425b4bc85e390ee26aa1600d790db",
+      "version": "0.1.5",
+      "tag": "v0.1.5",
+      "keyFingerprint": "9f86f804067eff359cd32707137dfaaea8710450985dda86b0392da5db63b8f8",
+      "targets": {
+        "windows-x86_64-nsis": {
+          "kind": "nsis",
+          "path": "nsis/Alhangeul_0.1.5_x64-setup.exe",
+          "size": 81450313,
+          "sha256": "56d2415def5d89cb5388e05fe15dc3b78beb9cc3fab56e171114609d7a8d016f",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaEFNampwWnpESWR2bUZZSkhTenhqVC9ibzR6VUJoSUg1S1k4SnJoRmwvN2I5U2ZKSWhMMXowZ25vNWJZQ3JEYytLbFJWOUtOaXJ1WWZrM2xLMmxlOTYxUkxIWnlYVFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU4NjY4CWZpbGU6QWxoYW5nZXVsXzAuMS41X3g2NC1zZXR1cC5leGUKdzBIU2J6QW4vM2czRnQyRkFsSnFTVFJYRE1MdUpGejE0NlAyQlBrdWVJem0zbmJ2NjhaYVBhaVdjWHNvc3IyRnpGUFYwcDhTNGlpblZyRnNndjRCQkE9PQo=",
+          "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_x64-setup.exe"
+        },
+        "windows-x86_64-msi": {
+          "kind": "msi",
+          "path": "msi/Alhangeul_0.1.5_x64_en-US.msi",
+          "size": 95051776,
+          "sha256": "b78d3627f7a8fa09d1294fdf806da9c3f0faa46a7ad349e0603388fb66c9a453",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaEFNampwWnpESWM5UnAwb0hrNDVZNXlOSHdZQkNvZGs2SFI0QkRreFpKZm9SWE5kYnJUdG1NODJuTi8vMDlhZlZNTmh2RFNVZ2lOWlE4SXl2cW5PeS96TnIycXNtaGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU4NjY4CWZpbGU6QWxoYW5nZXVsXzAuMS41X3g2NF9lbi1VUy5tc2kKQTB0TytXeFI4Rm5YVG4vdFdnTzQ4MXlIN2g0OVVvdmxEM0FnUjBrbTJwQ3pNUFZRYjJaa0xxN1FmQUFvMVE0NjBJMzk4aTJWTkxGbFg0VTBtRGpwQ1E9PQo=",
+          "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_x64_en-US.msi"
+        },
+        "linux-x86_64-appimage": {
+          "kind": "appimage",
+          "path": "Alhangeul_0.1.5_amd64.AppImage",
+          "size": 156641784,
+          "sha256": "02501c2d2ed1af5c445c0514f690d5516d6e770535d283712fe4babe9ed629fd",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaEFNampwWnpESVhXdUhJVThJM1FvT0lLdGNxY2Nkb3FJdWFXYTF1ZzArSFplS3lBMTZSL3JQUFZPRVJaWUh0Y2RUc0Y0OFlnSzdTVEFQUzBiTndUdDFCaEdzd3Z0THc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU2NDI0CWZpbGU6QWxoYW5nZXVsXzAuMS41X2FtZDY0LkFwcEltYWdlCjdFYkhpZkRtWTVpZC9LN2lzNWFad25DREtzY0p6K2diUHNGUWZ3eGhqMHI3MDV5N0FpRFQyeTk4YWc1N1BhRE45TGdkekZRVzZmckRuZVgwSUlwYkNnPT0K",
+          "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_amd64.AppImage"
+        }
+      }
+    }
+  },
+  "content": {
+    "summary": [
+      "rhwp 문서 엔진을 v0.9.2로 갱신했습니다. 중첩 표·글상자 배치 보존, HWP/HWPX 저장 안정성, 편집·메모 인쇄 및 PDF 호환성을 개선했습니다."
+    ],
+    "rhwpChanges": {
+      "status": "updated",
+      "paragraphs": [
+        "중첩 표 이어받기·마지막 행, 셀 안 개체 배치와 표 뒤 빈 문단의 쪽 소속을 보정하고, 한 문단에 표가 여럿 있는 문서에서 셀 편집 뒤에도 표 순서를 보존합니다.",
+        "HWP 저장 시 그림·개체 연결 레코드를 보존하고, HWPX 재저장 시 줄·중첩 표·병합 셀 배치와 글꼴·수식·차트 배치를 보강했습니다.",
+        "메모 편집·인쇄, 누름틀 이동, 그림 포함 링크 편집과 PDF 가져오기·내보내기(Windows 글꼴 조회·부분 임베딩, 책갈피·링크·SVG 보존)를 개선했습니다."
+      ]
+    },
+    "appChanges": [
+      "rhwp v0.9.2 파일 명령·페이지네이션 flush 및 인쇄 미리보기 계약을 데스크톱 어댑터에 호환 연결했습니다."
+    ],
+    "supportedEnvironments": [
+      "Windows x64와 Linux x64를 지원하며 Linux arm64에는 DEB를 제공합니다. Windows에는 WebView2 Runtime이 필요합니다."
+    ],
+    "installation": [
+      "일반 사용자 탐색기에는 사용자별 NSIS를 사용하세요. 관리자 환경 또는 UAC를 비활성화한 환경에는 시스템 설치인 MSI를 사용하세요.",
+      "Linux x64는 AppImage·DEB·RPM 중 배포판에 맞는 형식을 선택하세요. Linux arm64는 DEB를 사용하세요."
+    ],
+    "updateInstructions": [
+      "NSIS·MSI·AppImage는 문서를 저장한 뒤 앱에서 업데이트를 확인하세요. Windows에서는 현재와 같은 설치 형식으로 업데이트하세요.",
+      "DEB와 RPM은 기존 배포판과 아키텍처에 맞는 새 파일을 수동으로 설치하세요. AppImage 자동 업데이트에는 파일과 부모 폴더의 쓰기 권한이 필요합니다."
+    ],
+    "limitations": [
+      "Windows 설치 파일은 Authenticode 서명이 없어 Smart App Control이나 SmartScreen이 설치를 제한할 수 있습니다. 업데이터는 Minisign으로 다운로드한 파일을 검증합니다.",
+      "일부 문서와 글꼴의 배치 차이가 남을 수 있습니다. 관리자 권한 탐색기 또는 UAC를 비활성화한 환경에는 MSI를 사용하세요."
+    ],
+    "updaterSummary": "rhwp v0.9.2를 반영해 중첩 표·글상자 배치 보존, HWP/HWPX 저장 안정성, 편집·메모 인쇄 및 PDF 호환성을 개선했습니다. Windows는 현재와 같은 설치 형식으로 업데이트하세요.",
+    "references": {
+      "checkedAt": "2026-12-08T21:36:00.000Z",
+      "pullRequests": [
+        {
+          "number": 157,
+          "title": "Task #155: rhwp v0.9.2 자동 동기화 호환성 복구",
+          "url": "https://github.com/postmelee/alhangeul-tauri/pull/157",
+          "category": "app",
+          "summaryIncluded": true,
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/pull/157"
+          ]
+        },
+        {
+          "number": 158,
+          "title": "Sync rhwp upstream to v0.9.2",
+          "url": "https://github.com/postmelee/alhangeul-tauri/pull/158",
+          "category": "upstream",
+          "summaryIncluded": true,
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/actions/runs/48107048365"
+          ]
+        },
+        {
+          "number": 159,
+          "title": "Task #156: rhwp v0.9.2 반영 및 Alhangeul v0.1.5 준비",
+          "url": "https://github.com/postmelee/alhangeul-tauri/pull/159",
+          "category": "operations",
+          "summaryIncluded": false,
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/actions/runs/48117583452"
+          ]
+        },
+        {
+          "number": 160,
+          "title": "Release: Alhangeul v0.1.5 소스 통합",
+          "url": "https://github.com/postmelee/alhangeul-tauri/pull/160",
+          "category": "operations",
+          "summaryIncluded": false,
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/commit/772ec17ff4b425b4bc85e390ee26aa1600d790db"
+          ]
+        }
+      ],
+      "resolvedIssues": [
+        {
+          "number": 155,
+          "title": "Task: rhwp v0.9.2 자동 동기화 호환성 복구",
+          "url": "https://github.com/postmelee/alhangeul-tauri/issues/155",
+          "state": "CLOSED",
+          "resolution": "completed",
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/pull/157",
+            "https://github.com/postmelee/alhangeul-tauri/actions/runs/48107048365"
+          ]
+        }
+      ],
+      "relatedIssues": [
+        {
+          "number": 133,
+          "title": "Windows 11 Smart App Control 설치 차단을 조사하고 서명·설치 안내를 보완한다",
+          "url": "https://github.com/postmelee/alhangeul-tauri/issues/133",
+          "state": "OPEN",
+          "resolution": null,
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/issues/133"
+          ]
+        },
+        {
+          "number": 135,
+          "title": "SignPath Foundation 신청 준비: 보안 정책 갱신 및 개인정보처리방침 작성",
+          "url": "https://github.com/postmelee/alhangeul-tauri/issues/135",
+          "state": "OPEN",
+          "resolution": null,
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/issues/135"
+          ]
+        },
+        {
+          "number": 156,
+          "title": "Task: rhwp v0.9.2 수용 검증과 Alhangeul v0.1.5 공개",
+          "url": "https://github.com/postmelee/alhangeul-tauri/issues/156",
+          "state": "OPEN",
+          "resolution": null,
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/pull/159",
+            "https://github.com/postmelee/alhangeul-tauri/pull/160"
+          ]
+        }
+      ]
+    }
+  }
+}

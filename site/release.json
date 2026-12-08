@@ -1,14 +1,14 @@
 {
   "status": "published",
   "channel": "stable",
-  "version": "0.1.4",
-  "tag": "v0.1.4",
-  "publishedAt": "2026-11-21T23:07:51Z",
-  "notes": "rhwp v0.9.1을 반영해 표·문단 조판과 저장 후 다시 열기를 개선했습니다. 문서 열기와 로컬 글꼴 처리, PDF 정리 호환성도 보강했습니다. Windows는 현재와 같은 설치 형식으로 업데이트하세요.",
+  "version": "0.1.5",
+  "tag": "v0.1.5",
+  "publishedAt": "2026-12-08T21:35:14Z",
+  "notes": "rhwp v0.9.2를 반영해 중첩 표·글상자 배치 보존, HWP/HWPX 저장 안정성, 편집·메모 인쇄 및 PDF 호환성을 개선했습니다. Windows는 현재와 같은 설치 형식으로 업데이트하세요.",
   "downloads": {
-    "windows-x86_64-nsis": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.4/Alhangeul_0.1.4_x64-setup.exe",
-    "windows-x86_64-msi": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.4/Alhangeul_0.1.4_x64_en-US.msi",
-    "linux-x86_64-appimage": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.4/Alhangeul_0.1.4_amd64.AppImage"
+    "windows-x86_64-nsis": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_x64-setup.exe",
+    "windows-x86_64-msi": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_x64_en-US.msi",
+    "linux-x86_64-appimage": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_amd64.AppImage"
   },
   "updater": {
     "endpoint": "https://postmelee.github.io/alhangeul-tauri/updater/stable.json",
@@ -16,34 +16,34 @@
     "inventory": {
       "schemaVersion": 1,
       "repository": "postmelee/alhangeul-tauri",
-      "sourceSha": "dad348a78f059dad282c8803737306d31b163c9d",
-      "version": "0.1.4",
-      "tag": "v0.1.4",
+      "sourceSha": "772ec17ff4b425b4bc85e390ee26aa1600d790db",
+      "version": "0.1.5",
+      "tag": "v0.1.5",
       "keyFingerprint": "9f86f804067eff359cd32707137dfaaea8710450985dda86b0392da5db63b8f8",
       "targets": {
         "windows-x86_64-nsis": {
           "kind": "nsis",
-          "path": "nsis/Alhangeul_0.1.4_x64-setup.exe",
-          "size": 80123733,
-          "sha256": "327ae7d9a7f1ff232ef36ce482bc68df801634a0cf0a48a9710383ecfa978890",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaEFNampwWnpESVpEOVQ1Rnd2KzVMN21NSFJjNkFZamRGNWZVNWN0aU55MVBDZTl2SitkTS9YaFI1bkg2RUV2WUg5ZzJHazhCbndRWmQyM2MrSEhnbFMxT216cnduYndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzAwMDQwCWZpbGU6QWxoYW5nZXVsXzAuMS40X3g2NC1zZXR1cC5leGUKMy9xUkRZZVdnYUFPbHZ6OUcwWXp3SHlKWW1FTk9GZVJtczZjOXJxR21vK1lFZHJCVEJUOUIrTkw1clMrZ2xGdVVvY2F1SkFKZmRBVzVvOXRGc0F4RFE9PQo=",
-          "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.4/Alhangeul_0.1.4_x64-setup.exe"
+          "path": "nsis/Alhangeul_0.1.5_x64-setup.exe",
+          "size": 81450313,
+          "sha256": "56d2415def5d89cb5388e05fe15dc3b78beb9cc3fab56e171114609d7a8d016f",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaEFNampwWnpESWR2bUZZSkhTenhqVC9ibzR6VUJoSUg1S1k4SnJoRmwvN2I5U2ZKSWhMMXowZ25vNWJZQ3JEYytLbFJWOUtOaXJ1WWZrM2xLMmxlOTYxUkxIWnlYVFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU4NjY4CWZpbGU6QWxoYW5nZXVsXzAuMS41X3g2NC1zZXR1cC5leGUKdzBIU2J6QW4vM2czRnQyRkFsSnFTVFJYRE1MdUpGejE0NlAyQlBrdWVJem0zbmJ2NjhaYVBhaVdjWHNvc3IyRnpGUFYwcDhTNGlpblZyRnNndjRCQkE9PQo=",
+          "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_x64-setup.exe"
         },
         "windows-x86_64-msi": {
           "kind": "msi",
-          "path": "msi/Alhangeul_0.1.4_x64_en-US.msi",
-          "size": 93388800,
-          "sha256": "d2f05c9a67d8a54435695bbb5488b425390bed1a38c5b25f9a6dcee9adab13de",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaEFNampwWnpESWVxY2R6RkFaWXlxSVFpb1d3NlhCTU5OMkNuU21sL1R1SzgvdWlvbnZRdG1MeTM5eGZsS25NS2I1dDdUNUJkZ3hsc0VMd2NycncxcTFGdWNGNVRiTVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzAwMDQwCWZpbGU6QWxoYW5nZXVsXzAuMS40X3g2NF9lbi1VUy5tc2kKV0lxL3haTGFySXJUSmNCTmhaRjdjQzRneDdPay9QU09QWFYreXJDblhlZlJJdVFmSXVGc29OSmluOEpSNXNYeUc3NWVoZGowMkFrZ1dnTGJRWHVhRGc9PQo=",
-          "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.4/Alhangeul_0.1.4_x64_en-US.msi"
+          "path": "msi/Alhangeul_0.1.5_x64_en-US.msi",
+          "size": 95051776,
+          "sha256": "b78d3627f7a8fa09d1294fdf806da9c3f0faa46a7ad349e0603388fb66c9a453",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaEFNampwWnpESWM5UnAwb0hrNDVZNXlOSHdZQkNvZGs2SFI0QkRreFpKZm9SWE5kYnJUdG1NODJuTi8vMDlhZlZNTmh2RFNVZ2lOWlE4SXl2cW5PeS96TnIycXNtaGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU4NjY4CWZpbGU6QWxoYW5nZXVsXzAuMS41X3g2NF9lbi1VUy5tc2kKQTB0TytXeFI4Rm5YVG4vdFdnTzQ4MXlIN2g0OVVvdmxEM0FnUjBrbTJwQ3pNUFZRYjJaa0xxN1FmQUFvMVE0NjBJMzk4aTJWTkxGbFg0VTBtRGpwQ1E9PQo=",
+          "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_x64_en-US.msi"
         },
         "linux-x86_64-appimage": {
           "kind": "appimage",
-          "path": "Alhangeul_0.1.4_amd64.AppImage",
-          "size": 155544056,
-          "sha256": "4d307a0578cfdc2daa585d97a52b2346f81b9eeb54f9bd7df4634e4ac7db11ce",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaEFNampwWnpESWQ0bU9PbnpEQkFFWE1Nbm5WL1ZqQ0Z0MmtYWXlkZERPdWdyUTZZVFVoN2lKUk5vazZBdHR4YXhOL3hmS0ptQTUzSjNsZFNiNHdWem9iUHFQZGRadHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Mjk4NDUzCWZpbGU6QWxoYW5nZXVsXzAuMS40X2FtZDY0LkFwcEltYWdlCldFcUtobkk5ZUFPUkY5bFFZQU4zRUlGMFVHaFZEU1E0dzJqL0Q4N1I3cDhDMzY3Ym9rRzB6cW5TU21YWERSUExCMFdqaWU3UllXbW5TOEMwLy84S0RRPT0K",
-          "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.4/Alhangeul_0.1.4_amd64.AppImage"
+          "path": "Alhangeul_0.1.5_amd64.AppImage",
+          "size": 156641784,
+          "sha256": "02501c2d2ed1af5c445c0514f690d5516d6e770535d283712fe4babe9ed629fd",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaEFNampwWnpESVhXdUhJVThJM1FvT0lLdGNxY2Nkb3FJdWFXYTF1ZzArSFplS3lBMTZSL3JQUFZPRVJaWUh0Y2RUc0Y0OFlnSzdTVEFQUzBiTndUdDFCaEdzd3Z0THc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU2NDI0CWZpbGU6QWxoYW5nZXVsXzAuMS41X2FtZDY0LkFwcEltYWdlCjdFYkhpZkRtWTVpZC9LN2lzNWFad25DREtzY0p6K2diUHNGUWZ3eGhqMHI3MDV5N0FpRFQyeTk4YWc1N1BhRE45TGdkekZRVzZmckRuZVgwSUlwYkNnPT0K",
+          "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_amd64.AppImage"
         }
       }
     }
