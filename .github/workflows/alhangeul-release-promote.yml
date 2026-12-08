@@ -1,0 +1,168 @@
+name: Alhangeul Release Promote
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_version:
+        description: Stable X.Y.Z version to promote (e.g. 0.1.5).
+        required: true
+        type: string
+      release_tag:
+        description: Exact annotated tag matching v<release_version> (e.g. v0.1.5).
+        required: true
+        type: string
+      source_sha:
+        description: Exact 40-character product source commit SHA.
+        required: true
+        type: string
+      updater_run_id:
+        description: Successful alhangeul-desktop.yml mode=updater run ID for source_sha.
+        required: true
+        type: string
+      artifact_run_id:
+        description: Successful alhangeul-desktop.yml mode=artifact run ID for source_sha.
+        required: true
+        type: string
+      expected_sha256sums_sha256:
+        description: Expected 64-hex SHA-256 of the generated 10-line SHA256SUMS file.
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: alhangeul-release-promote-${{ inputs.release_tag }}
+  cancel-in-progress: false
+
+jobs:
+  promote-draft-assets:
+    name: Verify and upload 11 assets to draft Release
+    runs-on: ubuntu-24.04
+    environment: release
+    timeout-minutes: 20
+    permissions:
+      actions: read
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RELEASE_VERSION: ${{ inputs.release_version }}
+      RELEASE_TAG: ${{ inputs.release_tag }}
+      SOURCE_SHA: ${{ inputs.source_sha }}
+      UPDATER_RUN_ID: ${{ inputs.updater_run_id }}
+      ARTIFACT_RUN_ID: ${{ inputs.artifact_run_id }}
+      EXPECTED_SHA256SUMS_SHA256: ${{ inputs.expected_sha256sums_sha256 }}
+    steps:
+      - name: Validate promotion inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$RELEASE_VERSION" =~ ^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$ ]]
+          [[ "$RELEASE_TAG" == "v${RELEASE_VERSION}" ]]
+          [[ "$SOURCE_SHA" =~ ^[0-9a-f]{40}$ ]]
+          [[ "$UPDATER_RUN_ID" =~ ^[1-9][0-9]*$ ]]
+          [[ "$ARTIFACT_RUN_ID" =~ ^[1-9][0-9]*$ ]]
+          [[ "$EXPECTED_SHA256SUMS_SHA256" =~ ^[0-9a-f]{64}$ ]]
+
+      - name: Checkout exact product source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.source_sha }}
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: "24"
+          package-manager-cache: false
+
+      - name: Verify producer runs, tag, and empty draft Release
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+
+          for run_id in "$UPDATER_RUN_ID" "$ARTIFACT_RUN_ID"; do
+            info=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id")
+            path=$(jq -r '.path' <<<"$info")
+            sha=$(jq -r '.head_sha' <<<"$info")
+            status=$(jq -r '.status' <<<"$info")
+            conclusion=$(jq -r '.conclusion' <<<"$info")
+            test "$path" = ".github/workflows/alhangeul-desktop.yml"
+            test "$sha" = "$SOURCE_SHA"
+            test "$status" = "completed"
+            test "$conclusion" = "success"
+          done
+
+          peeled=$(git ls-remote --tags "https://github.com/$GITHUB_REPOSITORY.git" "refs/tags/${RELEASE_TAG}^{}" | awk '{print $1}')
+          test "$peeled" = "$SOURCE_SHA"
+
+          rel=$(gh release view "$RELEASE_TAG" -R "$GITHUB_REPOSITORY" --json isDraft,tagName,assets)
+          test "$(jq -r '.isDraft' <<<"$rel")" = "true"
+          test "$(jq -r '.tagName' <<<"$rel")" = "$RELEASE_TAG"
+          test "$(jq -r '.assets | length' <<<"$rel")" = "0"
+
+      - name: Download, verify, and upload exact 11 assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          WORK=$(mktemp -d)
+          mkdir -p "$WORK/updater" "$WORK/inventory" "$WORK/linux-x64" "$WORK/linux-arm64" "$WORK/upload"
+
+          gh run download "$UPDATER_RUN_ID" -R "$GITHUB_REPOSITORY" -n alhangeul-updater-windows-x64 -D "$WORK/updater"
+          gh run download "$UPDATER_RUN_ID" -R "$GITHUB_REPOSITORY" -n alhangeul-updater-linux-x64 -D "$WORK/updater"
+          gh run download "$UPDATER_RUN_ID" -R "$GITHUB_REPOSITORY" -n alhangeul-updater-release-inventory -D "$WORK/inventory"
+          gh run download "$ARTIFACT_RUN_ID" -R "$GITHUB_REPOSITORY" -n alhangeul-desktop-linux-x64 -D "$WORK/linux-x64"
+          gh run download "$ARTIFACT_RUN_ID" -R "$GITHUB_REPOSITORY" -n alhangeul-desktop-linux-arm64 -D "$WORK/linux-arm64"
+
+          node scripts/verify-desktop-artifacts.mjs \
+            --platform linux-x64 --root "$WORK/linux-x64" --source-sha "$SOURCE_SHA" \
+            --verify-inventory "$WORK/linux-x64/alhangeul-artifact-inventory.json"
+          node scripts/verify-desktop-artifacts.mjs \
+            --platform linux-arm64 --root "$WORK/linux-arm64" --source-sha "$SOURCE_SHA" \
+            --verify-inventory "$WORK/linux-arm64/alhangeul-artifact-inventory.json"
+
+          export TAURI_UPDATER_PUBLIC_KEY="$(node -p "require('./apps/desktop/src-tauri/tauri.updater.conf.json').plugins.updater.pubkey")"
+          node scripts/updater/release-inventory.mjs \
+            --root "$WORK/updater" --version "$RELEASE_VERSION" --tag "$RELEASE_TAG" \
+            --source-sha "$SOURCE_SHA" --public-key-env TAURI_UPDATER_PUBLIC_KEY
+
+          V="$RELEASE_VERSION"
+          cp "$WORK/updater/nsis/Alhangeul_${V}_x64-setup.exe" \
+             "$WORK/updater/nsis/Alhangeul_${V}_x64-setup.exe.sig" \
+             "$WORK/updater/msi/Alhangeul_${V}_x64_en-US.msi" \
+             "$WORK/updater/msi/Alhangeul_${V}_x64_en-US.msi.sig" \
+             "$WORK/updater/Alhangeul_${V}_amd64.AppImage" \
+             "$WORK/updater/Alhangeul_${V}_amd64.AppImage.sig" \
+             "$WORK/inventory/alhangeul-updater-release-inventory.json" \
+             "$WORK/linux-x64/deb/Alhangeul_${V}_amd64.deb" \
+             "$WORK/linux-x64/rpm/Alhangeul-${V}-1.x86_64.rpm" \
+             "$WORK/linux-arm64/deb/Alhangeul_${V}_arm64.deb" \
+             "$WORK/upload/"
+
+          FILES=(
+            "Alhangeul_${V}_x64-setup.exe"
+            "Alhangeul_${V}_x64-setup.exe.sig"
+            "Alhangeul_${V}_x64_en-US.msi"
+            "Alhangeul_${V}_x64_en-US.msi.sig"
+            "Alhangeul_${V}_amd64.AppImage"
+            "Alhangeul_${V}_amd64.AppImage.sig"
+            "alhangeul-updater-release-inventory.json"
+            "Alhangeul_${V}_amd64.deb"
+            "Alhangeul-${V}-1.x86_64.rpm"
+            "Alhangeul_${V}_arm64.deb"
+          )
+
+          (set -eC; cd "$WORK/upload"; sha256sum -- "${FILES[@]}" > SHA256SUMS)
+          (cd "$WORK/upload" && sha256sum -c SHA256SUMS)
+          ACTUAL_SUM=$(sha256sum "$WORK/upload/SHA256SUMS" | awk '{print $1}')
+          echo "SHA256SUMS=$ACTUAL_SUM"
+          test "$ACTUAL_SUM" = "$EXPECTED_SHA256SUMS_SHA256"
+
+          (cd "$WORK/upload" && gh release upload "$RELEASE_TAG" -R "$GITHUB_REPOSITORY" "${FILES[@]}" SHA256SUMS)
+
+          rel_after=$(gh release view "$RELEASE_TAG" -R "$GITHUB_REPOSITORY" --json isDraft,assets)
+          test "$(jq -r '.isDraft' <<<"$rel_after")" = "true"
+          test "$(jq -r '.assets | length' <<<"$rel_after")" = "11"
+          echo "UPLOADED_ASSETS=11"
