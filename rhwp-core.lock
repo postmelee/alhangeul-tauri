@@ -1,36 +1,36 @@
 lock_version = 1
 rhwp_repo = "https://github.com/edwardkim/rhwp.git"
 rhwp_ref_kind = "release-tag"
-rhwp_release_tag = "v0.9.2"
-rhwp_commit = "c5208776a4d6c53eb228ad240a5253f79934eb19"
-source_cargo_lock_sha256 = "455d0f5745675b7d60cf0a1674f34dccc413384f9a6fe75320bd586e774b8a25"
+rhwp_release_tag = "v0.9.3"
+rhwp_commit = "d29161a12171a8dab4982089752b25414fd2bd4f"
+source_cargo_lock_sha256 = "c200d191438330510b09b61776d774fa0ffc0eba90a1874e7330061cb26072ea"
 wasm_pack_version = "0.15.0"
 wasm_build_profile = "wasm-pack build --target web --release"
 
 [[artifacts]]
 path = "apps/studio-host/vendor/rhwp-core/package.json"
-sha256 = "d189eed761a233ce5ccbee81fc632dd1334d173e5de1a7e34fedecc605b4c020"
+sha256 = "8d71aa27690e8ed424cae2086c2bedc359fb0fe6d77769ef7f37a62ec2347c8d"
 size = 429
 
 [[artifacts]]
 path = "apps/studio-host/vendor/rhwp-core/rhwp.js"
-sha256 = "ad677db3d85c6c1142e65fd374c2f0d5853c0e4fbf580c608098ac24c4b2b7a0"
-size = 645027
+sha256 = "bd1c9d50a37eafa33b62b3cd732cdab27539e7c512d591611d3ee369ed11a90e"
+size = 689507
 
 [[artifacts]]
 path = "apps/studio-host/vendor/rhwp-core/rhwp.d.ts"
-sha256 = "9101b7865e77581cf1d89c36e8227a20d02124e93e5edd4c87ed754711b9287c"
-size = 261681
+sha256 = "606f459cad574e4c9733ab1734a6546a28423c45612486ba2715dae2db53a53f"
+size = 282544
 
 [[artifacts]]
 path = "apps/studio-host/vendor/rhwp-core/rhwp_bg.wasm"
-sha256 = "dac6a5af154038121b856ab1dd58c58a43f4a426c37a245af03a1174625dbedf"
-size = 29233693
+sha256 = "7d0979d5eebf3f733bf9807d602c891e889aa9d00248994239ee2b0bc8994a3c"
+size = 30429934
 
 [[artifacts]]
 path = "apps/studio-host/vendor/rhwp-core/rhwp_bg.wasm.d.ts"
-sha256 = "deafd5ed595ca6ae5e49c5576b738eff7b47691da595ccb87ddcfb9fcd2e2194"
-size = 88876
+sha256 = "bc86e174c2b5b4b03f24803ab911b1e343bcf2e76c3f87394324c890926473bc"
+size = 95011
 
 [[artifacts]]
 path = "apps/studio-host/vendor/rhwp-core/LICENSE"

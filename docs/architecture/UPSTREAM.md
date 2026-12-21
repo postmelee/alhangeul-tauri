@@ -5,8 +5,8 @@ Alhangeul의 유일한 지속 upstream은 [`edwardkim/rhwp`](https://github.com/
 ## 현재 고정 상태
 
 - upstream URL: `https://github.com/edwardkim/rhwp.git`
-- Stable release tag: `v0.9.2`
-- resolved commit: `c5208776a4d6c53eb228ad240a5253f79934eb19`
+- Stable release tag: `v0.9.3`
+- resolved commit: `d29161a12171a8dab4982089752b25414fd2bd4f`
 - 읽기 전용 source submodule: `third_party/rhwp`
 - 기계 검증 가능한 출처 lock: `rhwp-core.lock`
 - bundled WASM: `apps/studio-host/vendor/rhwp-core`
@@ -121,8 +121,8 @@ PDF command는 upstream `file:print-to-pdf` 메뉴 위치와 활성 규칙을 �
 
 ```sh
 scripts/update-upstream.sh \
-  --tag v0.9.2 \
-  --commit c5208776a4d6c53eb228ad240a5253f79934eb19 \
+  --tag v0.9.3 \
+  --commit d29161a12171a8dab4982089752b25414fd2bd4f \
   --run-checks
 ```
 
