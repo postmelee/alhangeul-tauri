@@ -25,6 +25,47 @@
       "sha256": "1268977a84efe8a0ecb8a57537c9d1e54e2380ddda1a9b72d838d9ff37ca3f75",
       "platform": "linux-arm64",
       "kind": "deb"
+    },
+    "nsis": {
+      "name": "alhangeul-updater-windows-x64",
+      "id": 17902013386,
+      "digest": "sha256:dcc5033cd250e80509aee662ea0556bbcbe12df100801179f871d5f59226add8",
+      "producerRun": 51909803210,
+      "workflowPath": ".github/workflows/alhangeul-desktop.yml",
+      "path": "nsis/Alhangeul_0.1.6_x64-setup.exe",
+      "sha256": "0ede288aff7a7dd3211aaecdb789573ffdaa552283b279bb1701ad45ef67bcd6",
+      "target": "windows-x86_64-nsis",
+      "targets": [
+        "windows-x86_64-nsis",
+        "windows-x86_64-msi"
+      ]
+    },
+    "msi": {
+      "name": "alhangeul-updater-windows-x64",
+      "id": 17902013386,
+      "digest": "sha256:dcc5033cd250e80509aee662ea0556bbcbe12df100801179f871d5f59226add8",
+      "producerRun": 51909803210,
+      "workflowPath": ".github/workflows/alhangeul-desktop.yml",
+      "path": "msi/Alhangeul_0.1.6_x64_en-US.msi",
+      "sha256": "f2f857f6388d1052710b97e2891504e6ceb484d8adfcaf8a976af3d4934a56b9",
+      "target": "windows-x86_64-msi",
+      "targets": [
+        "windows-x86_64-nsis",
+        "windows-x86_64-msi"
+      ]
+    },
+    "appimage": {
+      "name": "alhangeul-updater-linux-x64",
+      "id": 17901973600,
+      "digest": "sha256:9cc8184ac188f334f051b56f1935847216fc13e126e6cedb510def533afa30d6",
+      "producerRun": 51909803210,
+      "workflowPath": ".github/workflows/alhangeul-desktop.yml",
+      "path": "Alhangeul_0.1.6_amd64.AppImage",
+      "sha256": "f80b897190fc4bbcadc1e111211d76e7be9e5ab3e05cfff449682f754de8e730",
+      "target": "linux-x86_64-appimage",
+      "targets": [
+        "linux-x86_64-appimage"
+      ]
     }
   }
 }
