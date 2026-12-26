@@ -61,6 +61,7 @@ Task #166 Stage 1: rhwp v0.9.3 수용과 제품 버전 0.1.6 반영
 
 [PDF 실행 51925043991](https://github.com/postmelee/alhangeul-tauri/actions/runs/51925043991)에서 WebView2 158.0.4370.61과 EdgeDriver 159의 차이로 세션 생성이 실패했다.
 비게시 검증 범위에서 scripts/ci와 Windows PDF·설치 시험 설정에만 런타임과 일치하는 드라이버 준비를 추가한다.
+전체 의존성 체크아웃에서 시간 제한에 걸린 PDF 시험은 같은 gitlink의 공개 예제 두 개만 부분 체크아웃한다.
 제품과 설치 파일을 유지하고 typecheck:gui, test:automation, 동일 파일의 Windows 시험으로 검증한다.
 
 ### 커밋

@@ -17,7 +17,7 @@ if ($signature.Status -ne 'Valid' -or $signature.SignerCertificate.Subject -notm
   throw 'Expected a Microsoft-signed Edge WebDriver'
 }
 $actual = & $driver --version
-if ($LASTEXITCODE -ne 0 -or $actual -notmatch "^MSEdgeDriver $([regex]::Escape($version))( |$)") {
+if ($LASTEXITCODE -ne 0 -or $actual -notmatch "^(?:Microsoft Edge WebDriver|MSEdgeDriver) $([regex]::Escape($version))( |$)") {
   throw "WebView2 $version does not match $actual"
 }
 Write-Host "WebView2 $version / $actual"
