@@ -37,6 +37,8 @@ const service: TauriServiceOptions = {
   tauriDriverPath: inputs.driverPath,
   driverProvider: 'external',
   autoInstallTauriDriver: false,
+  ...(process.platform === 'win32' && process.env.ALHANGEUL_GUI_EDGE_DRIVER
+    ? { nativeDriverPath: process.env.ALHANGEUL_GUI_EDGE_DRIVER } : {}),
   autoDownloadEdgeDriver: true,
   captureBackendLogs: true,
   captureFrontendLogs: true,

@@ -98,7 +98,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.workflow_sha }}
-          submodules: true
+      - shell: bash
+        run: bash scripts/ci/checkout-pdf-fixtures.sh
       - name: Record exact context
         shell: pwsh
         run: |
@@ -183,6 +184,7 @@ jobs:
         run: |
           cargo install tauri-driver --version 2.0.6 --locked
           if ($LASTEXITCODE -ne 0) { throw 'Driver install failed' }
+          ./scripts/ci/prepare-webview-driver.ps1
       - name: Setup WebView2 policy
         id: policy
         shell: pwsh

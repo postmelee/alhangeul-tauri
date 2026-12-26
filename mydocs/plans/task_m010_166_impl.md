@@ -57,6 +57,13 @@ Task #166 Stage 1: rhwp v0.9.3 수용과 제품 버전 0.1.6 반영
 실행 가이드 Gate 2~3의 alhangeul-desktop.yml, check:desktop-artifacts, check:updater-artifacts를 적용한다.
 동일 파일의 설치와 Linux GUI, 문서 입출력·인쇄·썸네일 증거를 구분하고 git diff --check를 실행한다.
 
+### Windows 설치 시험의 드라이버 호환성
+
+[PDF 실행 51925043991](https://github.com/postmelee/alhangeul-tauri/actions/runs/51925043991)에서 WebView2 158.0.4370.61과 EdgeDriver 159의 차이로 세션 생성이 실패했다.
+비게시 검증 범위에서 scripts/ci와 Windows PDF·설치 시험 설정에만 런타임과 일치하는 드라이버 준비를 추가한다.
+전체 의존성 체크아웃에서 시간 제한에 걸린 PDF 시험은 같은 gitlink의 공개 예제 두 개만 부분 체크아웃한다.
+제품과 설치 파일을 유지하고 typecheck:gui, test:automation, 동일 파일의 Windows 시험으로 검증한다.
+
 ### 커밋
 
 Task #166 Stage 2: v0.1.6 비게시 빌드와 검증 결과 기록
@@ -89,6 +96,13 @@ Windows MSI·NSIS와 Linux AppImage의 v0.1.5 → v0.1.6 설치·재실행 및 �
 
 Task #166 Stage 4 + 최종 보고서: 운영 업데이트 결과와 검증 범위 정리
 
+### 운영 시험 입력과 환경
+
+기존 선택지가 0.1.4까지여서 두 공개 Release의 ID·태그·소스·파일과 실제 stable.json의 SHA-256을 0.1.6용 입력에 고정한다.
+Stage 3에서 Pages 데이터와 함께 tests/gui/production-upgrade-v0.1.6-inputs.json, 버전 허용 목록과 워크플로 계약 검사를 준비한다.
+제품은 다시 빌드하지 않는다. Stage 2의 예제 부분 체크아웃과 Microsoft 드라이버 검증을 활용한다.
+Stage 4에서 각 격리 환경의 공개본 설치, 미저장 문서 보호, 동의, 업데이트, 설정과 문서 재열기 및 후속 업데이트 없음까지 확인한다.
+
 ## 단계 의존성 및 위험과 대응
 
 검증이 끝난 단계마다 mydocs/working/에 보고서를 남긴다. 필수 실패 시 원인을 확인한 뒤 해당 단계부터 재개한다.
@@ -97,3 +111,5 @@ Task #166 Stage 4 + 최종 보고서: 운영 업데이트 결과와 검증 범�
 ## 승인 요청 사항
 
 Stage 1~2는 일괄 승인 범위다. Stage 3 진입 전에는 실제 후보, 파일과 미검증 범위를 작업지시자에게 제시한다.
+
+2026-12-26 작업지시자가 Stage 2 후보의 태그 생성, GitHub Release·Pages·안정 피드 공개 및 운영 업데이트 검증까지 승인했다.
