@@ -27,7 +27,9 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.workflow_sha }}
-          submodules: true
+      - name: Fetch the two pinned document fixtures
+        shell: bash
+        run: bash scripts/ci/checkout-pdf-fixtures.sh
       - name: Verify exact harness SHA
         shell: bash
         run: |
@@ -50,6 +52,9 @@ jobs:
       - name: Install pinned native driver
         shell: bash
         run: cargo install tauri-driver --version 2.0.6 --locked
+      - name: Match Windows WebDriver to WebView2
+        shell: pwsh
+        run: ./scripts/ci/prepare-webview-driver.ps1
       - name: Verify public release inputs and signatures
         id: public
         env:

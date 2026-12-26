@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "repository": "postmelee/alhangeul-tauri",
+  "endpoint": "https://postmelee.github.io/alhangeul-tauri/updater/stable.json",
+  "manifestSha256": "f699469cf86bcc75551edcaff73240a1f39543e1931a9e459df7955b0f8a6243",
+  "keyFingerprint": "9f86f804067eff359cd32707137dfaaea8710450985dda86b0392da5db63b8f8",
+  "releases": {
+    "n": {
+      "version": "0.1.5",
+      "tag": "v0.1.5",
+      "sourceSha": "772ec17ff4b425b4bc85e390ee26aa1600d790db",
+      "releaseId": 474242979,
+      "publishedAt": "2026-12-08T21:35:14Z",
+      "tagObject": "38bf2c33ac07e6363b070a4d6bd3cdc3c61a86e7",
+      "assets": [
+        {
+          "id": 852397350,
+          "name": "Alhangeul-0.1.5-1.x86_64.rpm",
+          "size": 100318880,
+          "digest": "sha256:80c2a62d16b141e3c191a0616a63895aacc29808e94804a2d1fd44a5a61c1641",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul-0.1.5-1.x86_64.rpm"
+        },
+        {
+          "id": 852397232,
+          "name": "Alhangeul_0.1.5_amd64.AppImage",
+          "size": 156641784,
+          "digest": "sha256:02501c2d2ed1af5c445c0514f690d5516d6e770535d283712fe4babe9ed629fd",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_amd64.AppImage"
+        },
+        {
+          "id": 852397283,
+          "name": "Alhangeul_0.1.5_amd64.AppImage.sig",
+          "size": 420,
+          "digest": "sha256:e755bd95d823ea7abb0ed3d331ea668943458bdd2fcac28f3b029081e0fe1793",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_amd64.AppImage.sig"
+        },
+        {
+          "id": 852397344,
+          "name": "Alhangeul_0.1.5_amd64.deb",
+          "size": 100321886,
+          "digest": "sha256:d4e499d1bbb863d60eb2a1ca4cbf2aad1f4525ec39871c83c393e8755732f173",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_amd64.deb"
+        },
+        {
+          "id": 852397555,
+          "name": "Alhangeul_0.1.5_arm64.deb",
+          "size": 99212658,
+          "digest": "sha256:3d3448ae99671523a2c65a8f8c3775e16c9b58b5e6fda6b4dc2d093428986ef4",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_arm64.deb"
+        },
+        {
+          "id": 852397233,
+          "name": "Alhangeul_0.1.5_x64-setup.exe",
+          "size": 81450313,
+          "digest": "sha256:56d2415def5d89cb5388e05fe15dc3b78beb9cc3fab56e171114609d7a8d016f",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_x64-setup.exe"
+        },
+        {
+          "id": 852397236,
+          "name": "Alhangeul_0.1.5_x64-setup.exe.sig",
+          "size": 420,
+          "digest": "sha256:dcd6ae9eae66ece0a9564a1ec57ff17545f05000ae512c7cebc9ffcd6261d9f0",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_x64-setup.exe.sig"
+        },
+        {
+          "id": 852397234,
+          "name": "Alhangeul_0.1.5_x64_en-US.msi",
+          "size": 95051776,
+          "digest": "sha256:b78d3627f7a8fa09d1294fdf806da9c3f0faa46a7ad349e0603388fb66c9a453",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_x64_en-US.msi"
+        },
+        {
+          "id": 852397231,
+          "name": "Alhangeul_0.1.5_x64_en-US.msi.sig",
+          "size": 420,
+          "digest": "sha256:7aa7e60088036612fa2963e1c6f42ca2726995e620a5502ffabbf0b82d5f1f56",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/Alhangeul_0.1.5_x64_en-US.msi.sig"
+        },
+        {
+          "id": 852397603,
+          "name": "SHA256SUMS",
+          "size": 976,
+          "digest": "sha256:8188a1447c74d428ad3fea5ad0f890262798ee1d6f59c64af4213d319801c1ab",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/SHA256SUMS"
+        },
+        {
+          "id": 852397290,
+          "name": "alhangeul-updater-release-inventory.json",
+          "size": 2606,
+          "digest": "sha256:ed4b0c1eedaabad0f7f23f7d8900dd49996c2fbc58c83392d28f8ad44290c306",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.5/alhangeul-updater-release-inventory.json"
+        }
+      ]
+    },
+    "next": {
+      "version": "0.1.6",
+      "tag": "v0.1.6",
+      "sourceSha": "0c63d9f79e4ee931c5517c20ad6e72671bad8eb7",
+      "releaseId": 498320457,
+      "publishedAt": "2026-12-26T11:09:39Z",
+      "tagObject": "f41b58a0d7c5ef04bd7bf7dd017a6cb01df73f8d",
+      "assets": [
+        {
+          "id": 945986249,
+          "name": "Alhangeul-0.1.6-1.x86_64.rpm",
+          "size": 101903430,
+          "digest": "sha256:fcc3002ca7a9a1aebac53bb3c16948bb1488b4e9527795feeb5bcdd43acdb33c",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul-0.1.6-1.x86_64.rpm"
+        },
+        {
+          "id": 945986139,
+          "name": "Alhangeul_0.1.6_amd64.AppImage",
+          "size": 157583864,
+          "digest": "sha256:f80b897190fc4bbcadc1e111211d76e7be9e5ab3e05cfff449682f754de8e730",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_amd64.AppImage"
+        },
+        {
+          "id": 945986195,
+          "name": "Alhangeul_0.1.6_amd64.AppImage.sig",
+          "size": 420,
+          "digest": "sha256:bf1f57cc85bccb1e3af0b2128be6eef71aab7c38c40af5c7a679f040cd642350",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_amd64.AppImage.sig"
+        },
+        {
+          "id": 945986247,
+          "name": "Alhangeul_0.1.6_amd64.deb",
+          "size": 101913792,
+          "digest": "sha256:ea85bdd5598679fb7a2386f159f97c4d091e2c118037a0c11150f46a650e4bc5",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_amd64.deb"
+        },
+        {
+          "id": 945986393,
+          "name": "Alhangeul_0.1.6_arm64.deb",
+          "size": 100915926,
+          "digest": "sha256:1268977a84efe8a0ecb8a57537c9d1e54e2380ddda1a9b72d838d9ff37ca3f75",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_arm64.deb"
+        },
+        {
+          "id": 945986134,
+          "name": "Alhangeul_0.1.6_x64-setup.exe",
+          "size": 82631314,
+          "digest": "sha256:0ede288aff7a7dd3211aaecdb789573ffdaa552283b279bb1701ad45ef67bcd6",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_x64-setup.exe"
+        },
+        {
+          "id": 945986131,
+          "name": "Alhangeul_0.1.6_x64-setup.exe.sig",
+          "size": 420,
+          "digest": "sha256:885089caad58008838355e90a9e8d815e672038f4413b8a93e959091ef70baaa",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_x64-setup.exe.sig"
+        },
+        {
+          "id": 945986129,
+          "name": "Alhangeul_0.1.6_x64_en-US.msi",
+          "size": 96489472,
+          "digest": "sha256:f2f857f6388d1052710b97e2891504e6ceb484d8adfcaf8a976af3d4934a56b9",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_x64_en-US.msi"
+        },
+        {
+          "id": 945986128,
+          "name": "Alhangeul_0.1.6_x64_en-US.msi.sig",
+          "size": 420,
+          "digest": "sha256:9424ca5358f64abd7282de885dc34e2d7136704846677e804e81f919ec4ca44e",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_x64_en-US.msi.sig"
+        },
+        {
+          "id": 945986492,
+          "name": "SHA256SUMS",
+          "size": 976,
+          "digest": "sha256:d5b4cbae93e3e62da51a0cc07416c1436ae36ef5c5b441a096d94a22c6a71620",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/SHA256SUMS"
+        },
+        {
+          "id": 945986197,
+          "name": "alhangeul-updater-release-inventory.json",
+          "size": 2606,
+          "digest": "sha256:b9c3b252f3df9c9990cc88209ee0ad5a5cb36f6b723fb0f93f0d97227ea72720",
+          "browser_download_url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/alhangeul-updater-release-inventory.json"
+        }
+      ]
+    }
+  }
+}

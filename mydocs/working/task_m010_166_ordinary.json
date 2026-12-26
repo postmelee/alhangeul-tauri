@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "version": "0.1.6",
+  "tag": "v0.1.6",
+  "sourceSha": "0c63d9f79e4ee931c5517c20ad6e72671bad8eb7",
+  "candidates": {
+    "nsis": {
+      "name": "alhangeul-desktop-windows-x64",
+      "id": 17899759783,
+      "digest": "sha256:640454ec5efdc4e645370e68fb398e59136d6c1d53ecc6b9043f22a50dd67358",
+      "producerRun": 51909780423,
+      "workflowPath": ".github/workflows/alhangeul-desktop.yml",
+      "path": "nsis/Alhangeul_0.1.6_x64-setup.exe",
+      "sha256": "ef8d46e240e23d8b7f545c0f10e65d23460f411b2a05b7f72efc11b6232595d4",
+      "platform": "windows-x64",
+      "kind": "nsis"
+    },
+    "msi": {
+      "name": "alhangeul-desktop-windows-x64",
+      "id": 17899759783,
+      "digest": "sha256:640454ec5efdc4e645370e68fb398e59136d6c1d53ecc6b9043f22a50dd67358",
+      "producerRun": 51909780423,
+      "workflowPath": ".github/workflows/alhangeul-desktop.yml",
+      "path": "msi/Alhangeul_0.1.6_x64_en-US.msi",
+      "sha256": "6006039dbd22e90b2186cbf9a7fd51c030bc53b60127a889d6a3447bf9358001",
+      "platform": "windows-x64",
+      "kind": "msi"
+    }
+  }
+}

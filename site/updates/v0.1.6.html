@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>알한글 v0.1.6 릴리즈 안내</title>
+        <meta name="description" content="긴 문서를 편집할 때 화면에 보이는 쪽을 더 빠르게 갱신합니다. 표 전체의 크기를 조절할 수 있고 문서를 저장한 뒤 다시 열 때 서식이 달라지는 문제를 줄였습니다." />
+        <meta property="og:title" content="알한글 v0.1.6 릴리즈 안내" />
+        <meta property="og:description" content="긴 문서를 편집할 때 화면에 보이는 쪽을 더 빠르게 갱신합니다. 표 전체의 크기를 조절할 수 있고 문서를 저장한 뒤 다시 열 때 서식이 달라지는 문제를 줄였습니다." />
+        <meta property="og:image" content="https://postmelee.github.io/alhangeul-tauri/assets/og-main.png" />
+        <link rel="canonical" href="https://postmelee.github.io/alhangeul-tauri/updates/v0.1.6.html" />
+        <link rel="icon" href="../../assets/logo/favicon.ico" />
+        <link rel="stylesheet" href="../styles.css?v=108-2" />
+        <script src="../package-downloads.js?v=108-2" defer></script>
+        <script src="../script.js?v=108-2" defer></script>
+    </head>
+    <body class="release-page" data-site-root="../" data-release-version="0.1.6" data-release-status="published">
+        <a class="skip-link" href="#main">본문으로 이동</a>
+        <header class="site-header" aria-label="주요 탐색">
+            <div class="site-header-inner">
+                <a class="brand-link" href="../" aria-label="알한글 홈"><img src="../../assets/logo/logo-256.png" alt="" width="28" height="28" /><span>알한글</span></a>
+                <nav class="header-actions" aria-label="주요 링크">
+                    <a class="header-link" href="./">업데이트 목록</a>
+                    <a class="header-link" href="../feedback/">문의/제보</a>
+                    <a class="header-link family-header-link" href="https://postmelee.github.io/alhangeul-macos/" aria-label="알한글 macOS 홈페이지로 이동">알한글 for macOS</a>
+                    <a class="header-link" href="https://github.com/postmelee/alhangeul-tauri">GitHub</a>
+                </nav>
+            </div>
+        </header>
+        <main class="updates-page page-enter" id="main">
+            <section class="updates-hero" aria-labelledby="updates-title">
+                <h1 id="updates-title">알한글 v0.1.6 릴리즈 안내</h1>
+                <p>공개일: <time datetime="2026-12-26T11:09:39Z">2026-12-26 KST</time></p>
+                <p>긴 문서를 편집할 때 화면에 보이는 쪽을 더 빠르게 갱신합니다. 표 전체의 크기를 조절할 수 있고 문서를 저장한 뒤 다시 열 때 서식이 달라지는 문제를 줄였습니다.</p>
+                <p data-version-status hidden></p>
+                <div class="updates-actions" aria-label="릴리즈 주요 링크">
+                    <a class="page-action-button" href="https://github.com/postmelee/alhangeul-tauri/releases/tag/v0.1.6">이 버전 다운로드</a>
+                    <a class="page-secondary-link" href="./#latest-download">최신 버전 다운로드</a>
+                </div>
+            </section>
+            <div class="updates-content">
+                <section class="updates-section" aria-labelledby="summary-title">
+                    <h2 id="summary-title">변경 요약</h2>
+                    <p>긴 문서를 편집할 때 화면에 보이는 쪽을 더 빠르게 갱신합니다. 표 전체의 크기를 조절할 수 있고 문서를 저장한 뒤 다시 열 때 서식이 달라지는 문제를 줄였습니다.</p>
+                </section>
+                <section class="updates-section" aria-labelledby="rhwp-title">
+                    <h2 id="rhwp-title">포함된 rhwp 변화</h2>
+                    <p>표의 손잡이를 끌어 전체 크기를 바꿀 수 있습니다. F5로 선택한 셀을 복사할 때 표 서식도 함께 복사합니다.</p>
+                    <p>글을 입력하거나 지울 때 줄이 다음 쪽으로 넘어가거나 앞쪽으로 당겨지면 화면에 보이는 다음 쪽과 커서 위치를 함께 갱신합니다.</p>
+                    <p>HWP로 저장할 때 미리보기를 갱신하고 HWPX에서 글맵시 설정을 보존합니다. 여러 쪽에 걸친 표에서는 병합한 행의 높이와 셀 경계를 더 정확하게 유지합니다.</p>
+                </section>
+                <section class="updates-section" aria-labelledby="app-title">
+                    <h2 id="app-title">알한글 앱 변화</h2>
+                    <p>Windows와 Linux용 알한글에 rhwp v0.9.3 편집기와 문서 엔진을 함께 반영했습니다. 설치 형식과 업데이트 방법은 이전 버전과 같습니다.</p>
+                </section>
+                <section class="updates-section" aria-labelledby="limitations-title">
+                    <h2 id="limitations-title">알려진 한계</h2>
+                    <ul><li>Windows 설치 파일은 Authenticode 서명이 없어 Smart App Control이나 SmartScreen이 설치를 제한할 수 있습니다. 업데이터는 Minisign으로 다운로드한 파일을 검증합니다.</li><li>설치된 글꼴에 따라 일부 문서의 줄바꿈이나 쪽 배치가 달라질 수 있습니다.</li><li>Windows에서 NSIS로 설치하면 일부 환경에서 탐색기에 문서 썸네일이 나타나지 않을 수 있습니다. MSI 강제 재설치 시 재부팅을 요청하는 경우 재부팅 후 썸네일 동작은 확인하지 못했습니다.</li></ul>
+                </section>
+                <section class="updates-section" aria-labelledby="installation-title">
+                    <h2 id="installation-title">설치와 업데이트</h2>
+                    <p>Windows x64와 Linux x64를 지원하며 Linux arm64에는 DEB를 제공합니다. Windows에는 WebView2 Runtime이 필요합니다.</p>
+                    <p>Windows에서 개인 계정으로 설치하려면 NSIS를 선택하세요. 관리자가 PC 전체에 설치하거나 사용자 계정 컨트롤(UAC)을 끈 환경에서는 MSI를 사용하세요.</p>
+                    <p>Linux x64는 AppImage·DEB·RPM 중 배포판에 맞는 형식을 선택하세요. Linux arm64는 DEB를 사용하세요.</p>
+                    <p>NSIS·MSI·AppImage는 문서를 저장한 뒤 앱에서 업데이트를 확인하세요. Windows에서는 현재와 같은 설치 형식으로 업데이트하세요.</p>
+                    <p>DEB와 RPM은 기존 배포판과 아키텍처에 맞는 새 파일을 수동으로 설치하세요. AppImage 자동 업데이트에는 파일과 부모 폴더의 쓰기 권한이 필요합니다.</p>
+                    <ul><li><a href="https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_x64-setup.exe">Windows x64 NSIS</a></li><li><a href="https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_x64_en-US.msi">Windows x64 MSI</a></li><li><a href="https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_amd64.AppImage">Linux x64 AppImage</a></li><li><a href="https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_amd64.deb">Linux x64 DEB</a></li><li><a href="https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul-0.1.6-1.x86_64.rpm">Linux x64 RPM</a></li><li><a href="https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_arm64.deb">Linux arm64 DEB</a></li></ul>
+                    <p><a href="https://github.com/postmelee/alhangeul-tauri/blob/devel/docs/releases/v0.1.6.md">검증 환경과 상세 기록</a> · <a href="https://github.com/postmelee/alhangeul-tauri/releases/tag/v0.1.6">GitHub Release</a></p>
+                </section>
+            </div>
+        </main>
+        <footer class="site-footer">
+            <div class="site-footer-inner">
+                <div class="footer-brand"><img src="../../assets/logo/logo-256.png" alt="" width="24" height="24" /><span>알한글</span></div>
+                <p>Windows와 Linux용 HWP/HWPX 문서 편집기입니다.</p>
+                <nav aria-label="푸터 링크"><a href="https://github.com/postmelee/alhangeul-tauri/blob/devel/LICENSE" rel="noreferrer">MIT License</a></nav>
+            </div>
+            <p class="family-mobile-note">macOS를 사용하시나요? <a href="https://postmelee.github.io/alhangeul-macos/">알한글 for macOS <span aria-hidden="true">→</span></a></p>
+        </footer>
+    </body>
+</html>

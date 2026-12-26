@@ -5,6 +5,8 @@
 
 ## 릴리즈 목록
 
+2026-12-26 20:09 KST에 GitHub 안정판 [v0.1.6](v0.1.6.md)을 공개했다. 설치 파일 6개를 포함한 공개 파일 11개와 업데이터 서명 3개를 다시 검증했다.
+
 2026-12-09 06:35 KST(`2026-12-08T21:35:14Z`)에 GitHub stable v0.1.5, 웹 다운로드와 안정 피드를 공개했다. 공개 파일 11개 및 Minisign 서명 3종을 원격 재검산했다. [v0.1.5 공개 기록](v0.1.5.md)
 
 2026-11-22 KST에 GitHub stable v0.1.4, 웹 다운로드와 안정 피드를 공개했다. 공개 파일 11개 및 웹 27개를 대조하고 실제 앱 안 v0.1.3→v0.1.4 업데이트 세 형식을 확인했다. [v0.1.4 공개 기록](v0.1.4.md)
@@ -15,6 +17,7 @@
 
 | 버전 | 상태 | 이전 공개 버전 | GitHub Release | 기록 |
 |---|---|---|---|---|
+| v0.1.6 | GitHub 안정판·웹·안정 피드 공개, 실제 0.1.5 → 0.1.6 업데이트 3종 확인 | v0.1.5 | [v0.1.6](https://github.com/postmelee/alhangeul-tauri/releases/tag/v0.1.6) | [v0.1.6 공개 기록과 노트](v0.1.6.md) |
 | v0.1.5 | GitHub stable·웹·피드 공개 완료(공개 파일 11개·Minisign 원격 재검산 통과) | v0.1.4 | [v0.1.5](https://github.com/postmelee/alhangeul-tauri/releases/tag/v0.1.5) | [v0.1.5 공개 기록과 노트](v0.1.5.md) |
 | v0.1.4 | GitHub stable·웹·피드 공개, 실제 0.1.3→0.1.4 업데이트 3종 확인 | v0.1.3 | [v0.1.4](https://github.com/postmelee/alhangeul-tauri/releases/tag/v0.1.4) | [v0.1.4 공개 기록과 노트](v0.1.4.md) |
 | v0.1.3 | GitHub stable·웹/피드 공개 / 실제012→013 지원3종 검증 완료 | v0.1.2 | [v0.1.3](https://github.com/postmelee/alhangeul-tauri/releases/tag/v0.1.3) | [v0.1.3 공개 기록과 노트](v0.1.3.md) |
