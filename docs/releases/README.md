@@ -17,7 +17,7 @@
 
 | 버전 | 상태 | 이전 공개 버전 | GitHub Release | 기록 |
 |---|---|---|---|---|
-| v0.1.6 | GitHub 안정판 공개 및 원격 파일 검증 완료 | v0.1.5 | [v0.1.6](https://github.com/postmelee/alhangeul-tauri/releases/tag/v0.1.6) | [v0.1.6 공개 기록과 노트](v0.1.6.md) |
+| v0.1.6 | GitHub 안정판·웹·안정 피드 공개 및 원격 파일 검증 완료 | v0.1.5 | [v0.1.6](https://github.com/postmelee/alhangeul-tauri/releases/tag/v0.1.6) | [v0.1.6 공개 기록과 노트](v0.1.6.md) |
 | v0.1.5 | GitHub stable·웹·피드 공개 완료(공개 파일 11개·Minisign 원격 재검산 통과) | v0.1.4 | [v0.1.5](https://github.com/postmelee/alhangeul-tauri/releases/tag/v0.1.5) | [v0.1.5 공개 기록과 노트](v0.1.5.md) |
 | v0.1.4 | GitHub stable·웹·피드 공개, 실제 0.1.3→0.1.4 업데이트 3종 확인 | v0.1.3 | [v0.1.4](https://github.com/postmelee/alhangeul-tauri/releases/tag/v0.1.4) | [v0.1.4 공개 기록과 노트](v0.1.4.md) |
 | v0.1.3 | GitHub stable·웹/피드 공개 / 실제012→013 지원3종 검증 완료 | v0.1.2 | [v0.1.3](https://github.com/postmelee/alhangeul-tauri/releases/tag/v0.1.3) | [v0.1.3 공개 기록과 노트](v0.1.3.md) |
