@@ -19,5 +19,5 @@ foreach ($step in ($workflow -split '(?m)^      - name:')) {
     if ($errors.Count -ne 0) { throw "Embedded PowerShell syntax failure: $($errors | Out-String)" }
     $count++
 }
-if ($count -ne 11) { throw "Expected 11 embedded scripts, found $count" }
+if ($count -ne 12) { throw "Expected 12 embedded scripts, found $count" }
 Write-Output "Production Windows workflow: $count PowerShell blocks parsed; no install executed."

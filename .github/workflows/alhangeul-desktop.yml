@@ -40,7 +40,7 @@ on:
         description: Exact approved target release for the public updater test.
         type: choice
         default: '0.1.3'
-        options: ['0.1.3', '0.1.4']
+        options: ['0.1.3', '0.1.4', '0.1.6']
       build_ref:
         description: Artifact mode requires a ref resolving to the selected workflow commit; other modes accept branch/tag/commit. Empty uses the workflow commit.
         required: false

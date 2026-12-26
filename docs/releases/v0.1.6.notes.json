@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "metadata": {
     "repository": "postmelee/alhangeul-tauri",
-    "status": "draft",
+    "status": "published",
     "version": "0.1.6",
     "tag": "v0.1.6",
     "sourceSha": "0c63d9f79e4ee931c5517c20ad6e72671bad8eb7",
-    "publishedAt": null,
+    "publishedAt": "2026-12-26T11:09:39Z",
     "rhwp": {
       "tag": "v0.9.3",
       "commit": "d29161a12171a8dab4982089752b25414fd2bd4f"
@@ -126,7 +126,7 @@
     ],
     "updaterSummary": "rhwp v0.9.3을 반영해 긴 문서 편집과 표 크기 조절을 개선했습니다. Windows에서는 현재와 같은 설치 형식으로 업데이트하세요.",
     "references": {
-      "checkedAt": "2026-12-26T09:06:20.194Z",
+      "checkedAt": "2026-12-26T11:10:37.767Z",
       "pullRequests": [
         {
           "number": 161,

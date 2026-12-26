@@ -7,6 +7,8 @@ const inputs = readUpgradeInputs();
 const service: TauriServiceOptions = {
   appBinaryPath: inputs.appPath, tauriDriverPath: inputs.driverPath,
   driverProvider: 'external', autoInstallTauriDriver: false,
+  ...(process.platform === 'win32' && process.env.ALHANGEUL_GUI_EDGE_DRIVER
+    ? { nativeDriverPath: process.env.ALHANGEUL_GUI_EDGE_DRIVER } : {}),
   autoDownloadEdgeDriver: process.platform === 'win32',
   captureBackendLogs: true, captureFrontendLogs: true, logDir: join(inputs.output, 'driver'),
 };

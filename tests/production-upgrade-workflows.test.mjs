@@ -1,6 +1,9 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
+import { fileURLToPath } from 'node:url';
+import { productionInputsPath, validateInputs } from '../scripts/updater/production-contract.mjs';
+import { readUpgradeInputs } from './gui/production-upgrade/inputs.ts';
 import { parse } from 'yaml';
 const read = name => readFile(new URL(`../.github/workflows/${name}`, import.meta.url), 'utf8');
 const desktop = parse(await read('alhangeul-desktop.yml'));
@@ -88,7 +91,7 @@ test('Windows initial install and final validation use versions from the verifie
   const job = windows.jobs.windows;
   const version = desktop.on.workflow_dispatch.inputs.production_upgrade_version;
   assert.equal(version.default, '0.1.3');
-  assert.deepEqual(version.options, ['0.1.3', '0.1.4']);
+  assert.deepEqual(version.options, ['0.1.3', '0.1.4', '0.1.6']);
   for (const os of ['windows', 'linux']) {
     assert.equal(desktop.jobs[`production-upgrade-${os}`].with.version, '${{ inputs.production_upgrade_version }}');
   }
@@ -101,4 +104,25 @@ test('Windows initial install and final validation use versions from the verifie
   for (const step of [install, validate]) {
     assert.ok(step.run.includes('-ExpectedVersion $env:EXPECTED_PRODUCT_VERSION'));
   }
+});
+
+test('0.1.6 공개 입력은 두 검증 경로에서 동일한 버전과 피드를 사용한다', async () => {
+  const root = fileURLToPath(new URL('../', import.meta.url));
+  const path = 'tests/gui/production-upgrade-v0.1.6-inputs.json';
+  const spec = JSON.parse(await readFile(productionInputsPath(root, path), 'utf8'));
+  for (const kind of ['nsis', 'msi', 'appimage']) {
+    const gui = readUpgradeInputs({
+      ALHANGEUL_PRODUCTION_ROOT: root, ALHANGEUL_PRODUCTION_KIND: kind,
+      ALHANGEUL_PRODUCTION_INPUTS: path, ALHANGEUL_PRODUCTION_PHASE: 'apply',
+      ALHANGEUL_PRODUCTION_APP: root, ALHANGEUL_PRODUCTION_DRIVER: root,
+      ALHANGEUL_PRODUCTION_OUTPUT: root,
+    });
+    assert.deepEqual([gui.fromVersion, gui.toVersion], ['0.1.5', '0.1.6']);
+    assert.equal(gui.target, validateInputs(spec, kind));
+    assert.equal(gui.manifestHash, spec.manifestSha256);
+  }
+  const drift = structuredClone(spec);
+  drift.releases.next.sourceSha = spec.releases.n.sourceSha;
+  assert.throws(() => validateInputs(drift, 'nsis'), /exact released product/);
+  assert.throws(() => validateInputs({ ...spec, manifestSha256: '0'.repeat(64) }, 'msi'), /approved exact manifest/);
 });
