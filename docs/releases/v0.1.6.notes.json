@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "metadata": {
+    "repository": "postmelee/alhangeul-tauri",
+    "status": "draft",
+    "version": "0.1.6",
+    "tag": "v0.1.6",
+    "sourceSha": "0c63d9f79e4ee931c5517c20ad6e72671bad8eb7",
+    "publishedAt": null,
+    "rhwp": {
+      "tag": "v0.9.3",
+      "commit": "d29161a12171a8dab4982089752b25414fd2bd4f"
+    },
+    "previous": {
+      "version": "0.1.5",
+      "tag": "v0.1.5",
+      "sourceSha": "772ec17ff4b425b4bc85e390ee26aa1600d790db",
+      "rhwp": {
+        "tag": "v0.9.2",
+        "commit": "c5208776a4d6c53eb228ad240a5253f79934eb19"
+      }
+    },
+    "assets": {
+      "windows-x86_64-nsis": {
+        "name": "Alhangeul_0.1.6_x64-setup.exe",
+        "size": 82631314,
+        "sha256": "0ede288aff7a7dd3211aaecdb789573ffdaa552283b279bb1701ad45ef67bcd6",
+        "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_x64-setup.exe"
+      },
+      "windows-x86_64-msi": {
+        "name": "Alhangeul_0.1.6_x64_en-US.msi",
+        "size": 96489472,
+        "sha256": "f2f857f6388d1052710b97e2891504e6ceb484d8adfcaf8a976af3d4934a56b9",
+        "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_x64_en-US.msi"
+      },
+      "linux-x86_64-appimage": {
+        "name": "Alhangeul_0.1.6_amd64.AppImage",
+        "size": 157583864,
+        "sha256": "f80b897190fc4bbcadc1e111211d76e7be9e5ab3e05cfff449682f754de8e730",
+        "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_amd64.AppImage"
+      },
+      "linux-x86_64-deb": {
+        "name": "Alhangeul_0.1.6_amd64.deb",
+        "size": 101913792,
+        "sha256": "ea85bdd5598679fb7a2386f159f97c4d091e2c118037a0c11150f46a650e4bc5",
+        "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_amd64.deb"
+      },
+      "linux-x86_64-rpm": {
+        "name": "Alhangeul-0.1.6-1.x86_64.rpm",
+        "size": 101903430,
+        "sha256": "fcc3002ca7a9a1aebac53bb3c16948bb1488b4e9527795feeb5bcdd43acdb33c",
+        "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul-0.1.6-1.x86_64.rpm"
+      },
+      "linux-aarch64-deb": {
+        "name": "Alhangeul_0.1.6_arm64.deb",
+        "size": 100915926,
+        "sha256": "1268977a84efe8a0ecb8a57537c9d1e54e2380ddda1a9b72d838d9ff37ca3f75",
+        "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_arm64.deb"
+      }
+    },
+    "updaterInventory": {
+      "schemaVersion": 1,
+      "repository": "postmelee/alhangeul-tauri",
+      "sourceSha": "0c63d9f79e4ee931c5517c20ad6e72671bad8eb7",
+      "version": "0.1.6",
+      "tag": "v0.1.6",
+      "keyFingerprint": "9f86f804067eff359cd32707137dfaaea8710450985dda86b0392da5db63b8f8",
+      "targets": {
+        "windows-x86_64-nsis": {
+          "kind": "nsis",
+          "path": "nsis/Alhangeul_0.1.6_x64-setup.exe",
+          "size": 82631314,
+          "sha256": "0ede288aff7a7dd3211aaecdb789573ffdaa552283b279bb1701ad45ef67bcd6",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaEFNampwWnpESVkwRERuWlJNRExKWkIrempOZWNRb0JQb1RXcWJBVWhLSGdxWEV4dTNkVDFReXY0OXp4YWgyQy9NKzV6c3oxbFB2SEt1eGwxYk95TmVvb1pDYjNlYndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjc0OTUyCWZpbGU6QWxoYW5nZXVsXzAuMS42X3g2NC1zZXR1cC5leGUKMzM2Ync2WE9vNU92RFRrc1hBZ3llTXRISkgrZEJ2WlpaaTA2aHMrVHpaUjR5bDhOaW1QLzcwWmhyMDZieUJBQVJDTlFySGlOUFFKa3N6N1dIOUFRQUE9PQo=",
+          "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_x64-setup.exe"
+        },
+        "windows-x86_64-msi": {
+          "kind": "msi",
+          "path": "msi/Alhangeul_0.1.6_x64_en-US.msi",
+          "size": 96489472,
+          "sha256": "f2f857f6388d1052710b97e2891504e6ceb484d8adfcaf8a976af3d4934a56b9",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaEFNampwWnpESVUwNncvcFBYRzJtS2JvMEJudThWY1piYlVpSVlZK3NQQ0VPdEYxNmliVnRkSEVLRVlndklQbW82QmJUWGVjRzdXY1ZSQ1YrcGFFY295VzA2ajRLRFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjc0OTUyCWZpbGU6QWxoYW5nZXVsXzAuMS42X3g2NF9lbi1VUy5tc2kKZzRHYWp0WFZNZ3dhN3FkM0tVQU5xcWNYdWhKN3N5VzE1SDNHZ1lpdmdqeXZtaEZVYUdKdEFiTGxGTWV6Y2VYVUlUWXNpNy9kSzRVaHZQV0poVVQ0QUE9PQo=",
+          "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_x64_en-US.msi"
+        },
+        "linux-x86_64-appimage": {
+          "kind": "appimage",
+          "path": "Alhangeul_0.1.6_amd64.AppImage",
+          "size": 157583864,
+          "sha256": "f80b897190fc4bbcadc1e111211d76e7be9e5ab3e05cfff449682f754de8e730",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaEFNampwWnpESVEvWUpaUC9nMTI1M3phS01RUk9UREQ5UXk2M0E3WGZHZXVKTU1nN3VaVkphNkloS3QxaDJLbExTQUFwSXU5djVCbFBBTUdoWWp4VnVTZVAreUk5eEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjc0MzE5CWZpbGU6QWxoYW5nZXVsXzAuMS42X2FtZDY0LkFwcEltYWdlCmIyTmFsSVh2Sk50anJ2OGgzQkQ4UTFUUkhjVy9qUFd2TkR0YUNsTnZxbC9zNjY2dEdlWExjbTQzcnRSWHB0YjJUbklFZFRzN25HUHoxR0tCQitncUFBPT0K",
+          "url": "https://github.com/postmelee/alhangeul-tauri/releases/download/v0.1.6/Alhangeul_0.1.6_amd64.AppImage"
+        }
+      }
+    }
+  },
+  "content": {
+    "summary": [
+      "긴 문서를 편집할 때 화면에 보이는 쪽을 더 빠르게 갱신합니다. 표 전체의 크기를 조절할 수 있고 문서를 저장한 뒤 다시 열 때 서식이 달라지는 문제를 줄였습니다."
+    ],
+    "rhwpChanges": {
+      "status": "updated",
+      "paragraphs": [
+        "표의 손잡이를 끌어 전체 크기를 바꿀 수 있습니다. F5로 선택한 셀을 복사할 때 표 서식도 함께 복사합니다.",
+        "글을 입력하거나 지울 때 줄이 다음 쪽으로 넘어가거나 앞쪽으로 당겨지면 화면에 보이는 다음 쪽과 커서 위치를 함께 갱신합니다.",
+        "HWP로 저장할 때 미리보기를 갱신하고 HWPX에서 글맵시 설정을 보존합니다. 여러 쪽에 걸친 표에서는 병합한 행의 높이와 셀 경계를 더 정확하게 유지합니다."
+      ]
+    },
+    "appChanges": [
+      "Windows와 Linux용 알한글에 rhwp v0.9.3 편집기와 문서 엔진을 함께 반영했습니다. 설치 형식과 업데이트 방법은 이전 버전과 같습니다."
+    ],
+    "supportedEnvironments": [
+      "Windows x64와 Linux x64를 지원하며 Linux arm64에는 DEB를 제공합니다. Windows에는 WebView2 Runtime이 필요합니다."
+    ],
+    "installation": [
+      "Windows에서 개인 계정으로 설치하려면 NSIS를 선택하세요. 관리자가 PC 전체에 설치하거나 사용자 계정 컨트롤(UAC)을 끈 환경에서는 MSI를 사용하세요.",
+      "Linux x64는 AppImage·DEB·RPM 중 배포판에 맞는 형식을 선택하세요. Linux arm64는 DEB를 사용하세요."
+    ],
+    "updateInstructions": [
+      "NSIS·MSI·AppImage는 문서를 저장한 뒤 앱에서 업데이트를 확인하세요. Windows에서는 현재와 같은 설치 형식으로 업데이트하세요.",
+      "DEB와 RPM은 기존 배포판과 아키텍처에 맞는 새 파일을 수동으로 설치하세요. AppImage 자동 업데이트에는 파일과 부모 폴더의 쓰기 권한이 필요합니다."
+    ],
+    "limitations": [
+      "Windows 설치 파일은 Authenticode 서명이 없어 Smart App Control이나 SmartScreen이 설치를 제한할 수 있습니다. 업데이터는 Minisign으로 다운로드한 파일을 검증합니다.",
+      "설치된 글꼴에 따라 일부 문서의 줄바꿈이나 쪽 배치가 달라질 수 있습니다.",
+      "Windows에서 NSIS로 설치하면 일부 환경에서 탐색기에 문서 썸네일이 나타나지 않을 수 있습니다. MSI 강제 재설치 시 재부팅을 요청하는 경우 재부팅 후 썸네일 동작은 확인하지 못했습니다."
+    ],
+    "updaterSummary": "rhwp v0.9.3을 반영해 긴 문서 편집과 표 크기 조절을 개선했습니다. Windows에서는 현재와 같은 설치 형식으로 업데이트하세요.",
+    "references": {
+      "checkedAt": "2026-12-26T09:06:20.194Z",
+      "pullRequests": [
+        {
+          "number": 161,
+          "title": "Task #156: 검증된 11개 릴리즈 asset 승격 워크플로우 추가",
+          "url": "https://github.com/postmelee/alhangeul-tauri/pull/161",
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/pull/161"
+          ],
+          "category": "operations",
+          "summaryIncluded": false
+        },
+        {
+          "number": 162,
+          "title": "Release: Alhangeul Release Promote 워크플로우 동기화",
+          "url": "https://github.com/postmelee/alhangeul-tauri/pull/162",
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/pull/162"
+          ],
+          "category": "operations",
+          "summaryIncluded": false
+        },
+        {
+          "number": 163,
+          "title": "Task #156: v0.1.5 공개 다운로드, 안정 업데이트 피드 및 최종 보고",
+          "url": "https://github.com/postmelee/alhangeul-tauri/pull/163",
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/pull/163"
+          ],
+          "category": "operations",
+          "summaryIncluded": false
+        },
+        {
+          "number": 164,
+          "title": "Release: v0.1.5 공개·검증 최종 기록 동기화",
+          "url": "https://github.com/postmelee/alhangeul-tauri/pull/164",
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/pull/164"
+          ],
+          "category": "operations",
+          "summaryIncluded": false
+        },
+        {
+          "number": 165,
+          "title": "Sync rhwp upstream to v0.9.3",
+          "url": "https://github.com/postmelee/alhangeul-tauri/pull/165",
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/pull/165"
+          ],
+          "category": "upstream",
+          "summaryIncluded": true
+        },
+        {
+          "number": 167,
+          "title": "Task #166: rhwp v0.9.3 수용과 Alhangeul 0.1.6 버전 상향",
+          "url": "https://github.com/postmelee/alhangeul-tauri/pull/167",
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/pull/167"
+          ],
+          "category": "operations",
+          "summaryIncluded": false
+        },
+        {
+          "number": 168,
+          "title": "Release: v0.1.6",
+          "url": "https://github.com/postmelee/alhangeul-tauri/pull/168",
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/pull/168"
+          ],
+          "category": "operations",
+          "summaryIncluded": false
+        }
+      ],
+      "resolvedIssues": [],
+      "relatedIssues": [
+        {
+          "number": 133,
+          "title": "Windows 11 Smart App Control 설치 차단을 조사하고 서명·설치 안내를 보완한다",
+          "url": "https://github.com/postmelee/alhangeul-tauri/issues/133",
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/issues/133"
+          ],
+          "state": "OPEN",
+          "resolution": null
+        },
+        {
+          "number": 135,
+          "title": "SignPath Foundation 신청 준비: 보안 정책 갱신 및 개인정보처리방침 작성",
+          "url": "https://github.com/postmelee/alhangeul-tauri/issues/135",
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/issues/135"
+          ],
+          "state": "OPEN",
+          "resolution": null
+        },
+        {
+          "number": 166,
+          "title": "Task: rhwp v0.9.3 수용 검증과 Alhangeul v0.1.6 공개",
+          "url": "https://github.com/postmelee/alhangeul-tauri/issues/166",
+          "evidence": [
+            "https://github.com/postmelee/alhangeul-tauri/issues/166"
+          ],
+          "state": "OPEN",
+          "resolution": null
+        }
+      ]
+    }
+  }
+}
