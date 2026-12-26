@@ -57,6 +57,12 @@ Task #166 Stage 1: rhwp v0.9.3 수용과 제품 버전 0.1.6 반영
 실행 가이드 Gate 2~3의 alhangeul-desktop.yml, check:desktop-artifacts, check:updater-artifacts를 적용한다.
 동일 파일의 설치와 Linux GUI, 문서 입출력·인쇄·썸네일 증거를 구분하고 git diff --check를 실행한다.
 
+### Windows 설치 시험의 드라이버 호환성
+
+[PDF 실행 51925043991](https://github.com/postmelee/alhangeul-tauri/actions/runs/51925043991)에서 WebView2 158.0.4370.61과 EdgeDriver 159의 차이로 세션 생성이 실패했다.
+비게시 검증 범위에서 scripts/ci와 Windows PDF·설치 시험 설정에만 런타임과 일치하는 드라이버 준비를 추가한다.
+제품과 설치 파일을 유지하고 typecheck:gui, test:automation, 동일 파일의 Windows 시험으로 검증한다.
+
 ### 커밋
 
 Task #166 Stage 2: v0.1.6 비게시 빌드와 검증 결과 기록

@@ -95,6 +95,10 @@ jobs:
             gir1.2-gtk-3.0 libgtk-3-0 libwebkit2gtk-4.1-0 openbox poppler-utils python3-gi python3-pyatspi \
             scrot webkit2gtk-driver xdotool xvfb
           test -c /dev/fuse
+      - name: Match Windows WebDriver to WebView2
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: ./scripts/ci/prepare-webview-driver.ps1
       - name: Record Windows installer Authenticode status
         if: runner.os == 'Windows' && env.ALHANGEUL_GUI_APP_VERSION == '0.1.4'
         shell: pwsh
