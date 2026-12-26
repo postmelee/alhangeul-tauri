@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "version": "0.1.6",
+  "tag": "v0.1.6",
+  "sourceSha": "0c63d9f79e4ee931c5517c20ad6e72671bad8eb7",
+  "candidates": {
+    "rpm": {
+      "name": "alhangeul-desktop-linux-x64",
+      "id": 17899821372,
+      "digest": "sha256:3809f90544ff6f6207bb64a60a2365b78c9d2d4c69fef461cd55e86f10093cc2",
+      "producerRun": 51909780423,
+      "workflowPath": ".github/workflows/alhangeul-desktop.yml",
+      "path": "rpm/Alhangeul-0.1.6-1.x86_64.rpm",
+      "sha256": "fcc3002ca7a9a1aebac53bb3c16948bb1488b4e9527795feeb5bcdd43acdb33c",
+      "platform": "linux-x64",
+      "kind": "rpm"
+    },
+    "arm64": {
+      "name": "alhangeul-desktop-linux-arm64",
+      "id": 17899555352,
+      "digest": "sha256:af03b8859b645b11031a1e3c645cf24b4a894e27424b02e80c60feabcd00cf4a",
+      "producerRun": 51909780423,
+      "workflowPath": ".github/workflows/alhangeul-desktop.yml",
+      "path": "deb/Alhangeul_0.1.6_arm64.deb",
+      "sha256": "1268977a84efe8a0ecb8a57537c9d1e54e2380ddda1a9b72d838d9ff37ca3f75",
+      "platform": "linux-arm64",
+      "kind": "deb"
+    }
+  }
+}
